@@ -104,10 +104,6 @@ keys:
     port: 27904
     secret: iWnqcse72j37fTzPbGwpRZ
   - cipher: chacha20-ietf-poly1305
-    id: '26'
-    port: 27904
-    secret: 0XyVVYonfphB8WsOIc4pz6
-  - cipher: chacha20-ietf-poly1305
     id: '27'
     port: 27904
     secret: uzmo9eKHluzb7fsufPIdEh
